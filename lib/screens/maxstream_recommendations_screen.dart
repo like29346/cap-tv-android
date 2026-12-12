@@ -330,8 +330,8 @@ class _MaxStreamRecommendationsScreenState
       PageRouteBuilder(
         pageBuilder: (context, animation, secondaryAnimation) =>
             mediaType == 'tv'
-            ? CAP TV PLUSSeriesScreen(seriesItem: Movie.fromJson(item))
-            : CAP TV PLUSDetailsScreen(
+            ? MaxStreamSeriesScreen(seriesItem: Movie.fromJson(item))
+            : MaxStreamDetailsScreen(
                 item: Movie.fromJson(item),
                 mediaType: mediaType,
               ),
