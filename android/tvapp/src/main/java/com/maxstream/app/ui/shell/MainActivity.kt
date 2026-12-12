@@ -79,7 +79,7 @@ class MainActivity : ComponentActivity() {
 
         try {
             setContent {
-                CAP TV PLUSTheme {
+                MaxStreamTheme {
                     TvAppRoot()
                 }
             }
