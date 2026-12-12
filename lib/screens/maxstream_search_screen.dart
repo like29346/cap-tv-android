@@ -1239,8 +1239,8 @@ class _MaxStreamSearchScreenState extends State<MaxStreamSearchScreen>
           context,
           MaterialPageRoute(
             builder: (_) => isTv
-                ? CAP TV PLUSSeriesScreen(seriesItem: Movie.fromJson(item))
-                : CAP TV PLUSDetailsScreen(
+                ? MaxStreamSeriesScreen(seriesItem: Movie.fromJson(item))
+                : MaxStreamDetailsScreen(
                     item: Movie.fromJson(item),
                     mediaType: isTv ? 'tv' : 'movie',
                   ),
@@ -1487,8 +1487,8 @@ class _MaxStreamSearchScreenState extends State<MaxStreamSearchScreen>
           PageRouteBuilder(
             pageBuilder: (context, animation, secondaryAnimation) =>
                 mediaType == 'tv'
-                ? CAP TV PLUSSeriesScreen(seriesItem: Movie.fromJson(item))
-                : CAP TV PLUSDetailsScreen(
+                ? MaxStreamSeriesScreen(seriesItem: Movie.fromJson(item))
+                : MaxStreamDetailsScreen(
                     item: Movie.fromJson(item),
                     mediaType: mediaType,
                   ),

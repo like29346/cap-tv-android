@@ -98,7 +98,7 @@ class NotificationRouter {
       await Navigator.of(context).push(
         MaterialPageRoute<void>(
           builder: (_) => isMovie
-              ? CAP TV PLUSDetailsScreen(item: item, mediaType: 'movie')
+              ? MaxStreamDetailsScreen(item: item, mediaType: 'movie')
               : MaxStreamSeriesScreen(seriesItem: item),
         ),
       );
