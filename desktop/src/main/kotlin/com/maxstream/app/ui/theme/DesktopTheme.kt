@@ -71,7 +71,7 @@ private val DarkColors = darkColorScheme(
 )
 
 // Streaming-app scale: tight display sizes for heroes, comfortable body text.
-private val CAP TV PLUSTypography = Typography(
+private val MaxStreamTypography = Typography(
     displayLarge = TextStyle(
         fontFamily = FontFamily.SansSerif,
         fontWeight = FontWeight.Bold,
@@ -167,7 +167,7 @@ private val CAP TV PLUSTypography = Typography(
     ),
 )
 
-private val CAP TV PLUSShapes = Shapes(
+private val MaxStreamShapes = Shapes(
     extraSmall = RoundedCornerShape(4.dp),
     small = RoundedCornerShape(8.dp),
     medium = RoundedCornerShape(12.dp),
