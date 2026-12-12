@@ -298,7 +298,7 @@ class StreamExtractor(private val context: Context) {
             VidemExtractor(),
             FilemoonExtractor(),
             NetMirrorExtractor(),
-            CAP TV PLUSApiExtractor(),
+            MaxStreamApiExtractor(),
             StreamWishExtractor(),
             DoodLaExtractor(),
             VidMoLyExtractor(),
