@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1029204904633",
+    "firebase_url": "https://cap-tvplus-default-rtdb.firebaseio.com",
+    "project_id": "cap-tvplus",
+    "storage_bucket": "cap-tvplus.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1029204904633:android:08963dc63927f8d638a968",
+        "android_client_info": {
+          "package_name": "com.maxstream.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYir9Byo2QH78Y-TpxIfWmChaEg-ZkVJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
