@@ -1,0 +1,8 @@
+CAP TV Android customization
+
+- Android launcher/app display name changed to: Cap tv
+- Firebase configuration retained from the supplied v5 project (Firebase project: cap-tvplus).
+- Android applicationId/namespace intentionally remain com.maxstream.app because the supplied Firebase Android app registration and google-services.json are registered to that package. Changing it requires registering the new package in Firebase and downloading a matching google-services.json.
+- TMDB API key is not included; configure it using the project's documented secrets setup before expecting catalog metadata to load.
+- This is the customized Flutter source project, not a compiled APK. Build a debug APK with: flutter pub get && flutter build apk --debug
+- Release APK requires a private Android signing keystore.
